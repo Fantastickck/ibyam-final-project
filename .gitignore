@@ -1,0 +1,13 @@
+.env
+data/*.sqlite*
+data/*.jsonl
+__pycache__/
+.venv/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+final_notebook_data/
+*.zip

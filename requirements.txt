@@ -1,0 +1,9 @@
+langchain==1.2.10
+langchain-openai==1.1.16
+langgraph==1.0.10
+langgraph-prebuilt==1.0.8
+langgraph-checkpoint-sqlite==3.0.3
+langfuse==2.60.10
+python-dotenv>=1,<2
+ipykernel>=6,<8
+nbformat>=5,<6
